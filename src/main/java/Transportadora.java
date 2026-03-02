@@ -13,7 +13,11 @@ public class Transportadora implements Frete {
     @Override
     public double dfe(double peso, Long distanciaKM) {
         double resultado;
-        resultado = 12 + (1.50 * pesoKg) +  (0.05 * distanciaKM);
+        resultado = 20 + (1.00 * pesoKg) +  (0.03 * distanciaKM);
+
+        if(pesoKg > 50.0){
+            return resultado * 0.9;
+        }
         return resultado;
     }
 }
